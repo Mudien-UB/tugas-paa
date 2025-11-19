@@ -1,24 +1,16 @@
 #include <iostream>
 
-int countFibonacci(int n){
-  if(n == 0) return 0;
-  if(n == 1) return 1;
-  return countFibonacci(n - 1) + countFibonacci(n - 2);
-}
+int main() {
 
-int main (){
-
-  int n = 10, x = 0, y = 1;
-
-  for (int i = 0; i < n; i++) {
-  //   std::cout << x << " ";
-  //   int temp = x + y;
-  //   x = y;
-  //   y = temp;
-
-    std::cout << countFibonacci(i) << " ";
+  int n = 10, x = 0, y = 1;     // 3
+  for (int i = 0; i < n; i++) { // 1 /n /n
+    std::cout << x << " ";      // n
+    int temp = x + y;           // n
+    x = y;                      // n
+    y = temp;                   // n
   }
-	
 
-	return 0;
+  return 0;
 }
+
+// total = 3 + 1 + 6n  => jika n = 10 => 64
